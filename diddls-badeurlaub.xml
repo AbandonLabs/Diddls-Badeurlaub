@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  xscreensaver-format configuration for diddls-badeurlaub.
+  Read by /usr/bin/xfce4-screensaver-configure.py when the user clicks
+  "Configure" in xfce4-screensaver-preferences.
+
+  Settings are stored in the xfce4-screensaver xfconf channel under
+  /screensavers/diddls-badeurlaub/<key>, which the diddl binary reads at
+  startup via load_settings().
+-->
+<screensaver name="diddls-badeurlaub" _label="Diddls Badeurlaub">
+
+  <description>Diddls interaktiver Unterwasser-Bildschirmschoner
+  
+Dies ist ein xfce4-Klon des Bildschirmschoners &quot;Diddls Badeurlaub&quot;,
+der 1999 von Independent Arts Software für Windows veröffentlicht wurde.
+Unser spezieller Dank gilt dem Erfinder und Künstler der bezaubernden Diddl-Maus,
+Thomas Goletz!</description>
+
+  <!-- Volume controls (0.0 = silent, 1.0 = full) -->
+  <slider id="volume-master"   label="Gesamtlautstärke" type="slider"
+          low="0.0" high="1.0" default="0.5"
+          low-label="stumm" high-label="laut"/>
+  <slider id="volume-music"    label="Hintergrundmusik"  type="slider"
+          low="0.0" high="1.0" default="0.8"
+          low-label="stumm" high-label="laut"/>
+  <slider id="volume-bubbling" label="Blubbern"          type="slider"
+          low="0.0" high="1.0" default="0.4"
+          low-label="stumm" high-label="laut"/>
+  <slider id="volume-scenes"   label="Szenengeräusche"   type="slider"
+          low="0.0" high="1.0" default="0.7"
+          low-label="stumm" high-label="laut"/>
+  <slider id="volume-clicks"   label="Klickgeräusche"    type="slider"
+          low="0.0" high="1.0" default="0.8"
+          low-label="stumm" high-label="laut"/>
+
+  <!-- Density / frequency controls -->
+  <slider id="frequency-seabed"  label="Algen und Steine" type="slider"
+          low="0.2" high="1.0" default="1.0"
+          low-label="wenige" high-label="viele"/>
+  <slider id="frequency-fish"    label="Fische"            type="slider"
+          low="0.2" high="1.0" default="0.2"
+          low-label="wenige" high-label="viele"/>
+  <slider id="frequency-bubbles" label="Blasen"            type="slider"
+          low="0.0" high="1.0" default="0.5"
+          low-label="keine" high-label="viele"/>
+
+  <!-- Scene enable / disable -->
+  <boolean id="scene-fass"            label="Fass"            type="checkbox" default="true"/>
+  <boolean id="scene-schwan"          label="Schwan"          type="checkbox" default="true"/>
+  <boolean id="scene-ruderboot"       label="Ruderboot"       type="checkbox" default="true"/>
+  <boolean id="scene-delphinboot"     label="Delphinboot"     type="checkbox" default="true"/>
+  <boolean id="scene-delphinschaukel" label="Delphinschaukel" type="checkbox" default="true"/>
+  <boolean id="scene-karibik"         label="Karibik"         type="checkbox" default="true"/>
+  <boolean id="scene-diddlina"        label="Diddlina"        type="checkbox" default="true"/>
+  <boolean id="scene-palmenboot"      label="Palmenboot"      type="checkbox" default="true"/>
+  <boolean id="scene-seenot"          label="Seenot"          type="checkbox" default="true"/>
+  <boolean id="scene-luftblase"       label="Luftblase"       type="checkbox" default="true"/>
+  <boolean id="scene-logo"            label="Logo"            type="checkbox"/>
+  <boolean id="scene-fahrrad"         label="Fahrrad"         type="checkbox" default="true"/>
+  <boolean id="scene-fisch"           label="Fisch"           type="checkbox" default="true"/>
+  <boolean id="scene-uboot"           label="U-Boot"          type="checkbox" default="true"/>
+
+</screensaver>

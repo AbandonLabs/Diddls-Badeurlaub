@@ -1,0 +1,15 @@
+[Desktop Entry]
+Version=1.0
+Encoding=UTF-8
+Name=Diddls Badeurlaub
+Name[de]=Diddls Badeurlaub
+Comment=Diddl's interactive underwater animation screensaver
+Comment[de]=Diddls interaktiver Unterwasser-Bildschirmschoner
+Exec=@SAVERDIR@/diddl
+TryExec=@SAVERDIR@/diddl
+StartupNotify=false
+Terminal=false
+Type=Application
+Categories=Screensaver;
+OnlyShowIn=XFCE;
+Hidden=true

@@ -1,0 +1,187 @@
+<h1 id="diddls-badeurlaub">Diddls Badeurlaub</h1>
+<p>An interactive underwater animation screensaver for XFCE4, based on
+the original <em>Diddls Badeurlaub</em> screensaver released in 1999 by
+Independent Arts Software for Windows.</p>
+<p>Special thanks to Thomas Goletz, creator and artist of the enchanting
+Diddl mouse!</p>
+<hr />
+<h2 id="features">Features</h2>
+<p>14 animated scenes, each interactive:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Scene</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fass</td>
+<td>Diddl floating in a barrel</td>
+</tr>
+<tr class="even">
+<td>Schwan</td>
+<td>Diddl riding a swan</td>
+</tr>
+<tr class="odd">
+<td>Ruderboot</td>
+<td>Diddl in a rowboat — the boat sinks</td>
+</tr>
+<tr class="even">
+<td>Delphinboot</td>
+<td>Diddl towed by a dolphin — the rope snaps</td>
+</tr>
+<tr class="odd">
+<td>Delphinschaukel</td>
+<td>Diddl swinging on a dolphin</td>
+</tr>
+<tr class="even">
+<td>Karibik</td>
+<td>Diddl sipping a tropical drink</td>
+</tr>
+<tr class="odd">
+<td>Diddlina</td>
+<td>Diddl and Diddlina in a love boat</td>
+</tr>
+<tr class="even">
+<td>Palmenboot</td>
+<td>Diddl in a palm boat</td>
+</tr>
+<tr class="odd">
+<td>Seenot</td>
+<td>Diddl in distress, attacked by biting fish</td>
+</tr>
+<tr class="even">
+<td>Luftblase</td>
+<td>Diddl in a giant bubble</td>
+</tr>
+<tr class="odd">
+<td>Logo</td>
+<td>The Diddl logo</td>
+</tr>
+<tr class="even">
+<td>Fahrrad</td>
+<td>Diddl riding an underwater bicycle</td>
+</tr>
+<tr class="odd">
+<td>Fisch</td>
+<td>Diddl swimming together with a big fish</td>
+</tr>
+<tr class="even">
+<td>U-Boot</td>
+<td>Diddl in a submarine</td>
+</tr>
+</tbody>
+</table>
+<p>Click on a scene to interact with it. Each scene also has ambient
+animations (swimming fish, rising bubbles, algae, rocks) and background
+music.</p>
+<p>Interaction only works if the screensaver binary is launched
+manually. If run by xfce4-screensaver, the screensaver will exit on any
+interaction.</p>
+<hr />
+<h2 id="dependencies">Dependencies</h2>
+<ul>
+<li><strong>SDL2</strong> — window management and input</li>
+<li><strong>libGL / Mesa</strong> — OpenGL rendering</li>
+<li><strong>libpng</strong> — PNG texture loading</li>
+<li><strong>libopenal</strong> — audio playback (OpenAL)</li>
+<li><strong>libxfconf-0</strong> <em>(optional)</em> — XFCE settings
+integration</li>
+</ul>
+<p>Install on Debian/Ubuntu:</p>
+<pre><code>sudo apt install libsdl2-dev libgl-dev libpng-dev libopenal-dev libxfconf-0-dev</code></pre>
+<hr />
+<h2 id="build">Build</h2>
+<div class="sourceCode" id="cb2"><pre class="sourceCode sh"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Build</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">make</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Install system-wide (adjust PREFIX as needed)</span></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">sudo</span> make install PREFIX=/usr</span></code></pre></div>
+<p>The binary is installed to
+<code>$(libexecdir)/xfce4-screensaver/diddl</code>. Media assets go to
+<code>$(datadir)/diddls-badeurlaub/media.tar</code>.</p>
+<hr />
+<h2 id="settings">Settings</h2>
+<p>Settings are managed via the XFCE screensaver preferences UI
+(<em>xfce4-screensaver-preferences → Diddls Badeurlaub →
+Configure</em>).</p>
+<p>The following options are available:</p>
+<p><strong>Volume</strong> - Master volume - Background music volume -
+Bubbling sound volume - Scene sound volume - Click sound volume</p>
+<p><strong>Density</strong> - Algae and rocks density - Fish density -
+Bubble density</p>
+<p><strong>Scenes</strong> Individual scenes can be enabled or
+disabled.</p>
+<p>Settings are stored in the <code>xfce4-screensaver</code> xfconf
+channel under <code>/screensavers/diddls-badeurlaub/</code>. They can
+also be edited with <code>xfconf-query</code> or
+<code>xfce4-settings-editor</code>.</p>
+<hr />
+<h2 id="background-music">Background Music</h2>
+<p>The screensaver plays five background tracks in rotation (WAV format,
+original recordings from the 1999 Windows release):</p>
+<ul>
+<li>TG16X — background track 1</li>
+<li>TG17X — background track 2</li>
+<li>TG19X — background track 3</li>
+<li>TG20X — background track 4</li>
+<li>TG21X — background track 5</li>
+</ul>
+<hr />
+<h2 id="keyboard-shortcuts">Keyboard Shortcuts</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>→</code></td>
+<td>Next scene</td>
+</tr>
+<tr class="even">
+<td><code>←</code></td>
+<td>Previous scene</td>
+</tr>
+<tr class="odd">
+<td><code>M</code></td>
+<td>Toggle mute</td>
+</tr>
+<tr class="even">
+<td><code>F5</code></td>
+<td>Toggle fullscreen</td>
+</tr>
+<tr class="odd">
+<td><code>Esc</code></td>
+<td>Quit</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="portability">Portability</h2>
+<p>The codebase is structured for future portability:</p>
+<ul>
+<li><code>src/platform.h</code> — documents platform boundaries;
+contains <code>detect_embedded_mode()</code> for xscreensaver/XFCE
+window embedding detection</li>
+<li>GLX fallback context (for rendering into a foreign X11 window) is
+isolated in <code>src/main.cpp</code></li>
+<li>Settings backend is isolated in <code>src/settings.cpp</code> behind
+<code>#ifdef HAVE_XFCONF</code></li>
+</ul>
+<p>To port to <strong>xscreensaver</strong> (non-XFCE): the
+<code>-window-id</code> / <code>XSCREENSAVER_WINDOW</code> detection
+already works. Replace the xfconf settings backend if per-screensaver
+configuration is desired.</p>
+<p>To port to <strong>Windows</strong>: replace GLX with WGL,
+<code>setenv()</code> with <code>SetEnvironmentVariable()</code>, and
+the xfconf settings backend with the Win32 registry or an
+<code>.ini</code> file.</p>
+<hr />
+<h2 id="license">License</h2>
+<p>Original artwork and music copyright © Thomas Goletz / Independent
+Arts Software GmbH. This Linux port is a fan recreation for personal
+use.</p>
